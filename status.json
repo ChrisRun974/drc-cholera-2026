@@ -1,0 +1,24 @@
+{
+ "partenaires": {
+  "tour": "Tour d’octobre 2026",
+  "fichier": "Matrice des capacités, tour d’octobre (63 lignes)",
+  "importe_le": "2026-11-14",
+  "statut": "Intégrée (S49)"
+ },
+ "epi4w": {
+  "annee": 2026,
+  "semaine": 49,
+  "genere_le": "2026-12-18",
+  "partenaires": "tour d’octobre 2026",
+  "emplacement": "Dropbox EPIDATA"
+ },
+ "epi": {
+  "annee": 2026,
+  "semaine": 49,
+  "cas": 71212,
+  "deces": 1758,
+  "zs_non_rapportees": 12,
+  "publie_le": "2026-12-18T15:00:38.678Z"
+ },
+ "mis_a_jour_le": "2026-12-18T15:00:39.045Z"
+}
