@@ -8,9 +8,9 @@
  "epi4w": {
   "annee": 2026,
   "semaine": 49,
-  "genere_le": "2026-12-18",
-  "partenaires": "tour d’octobre 2026",
-  "emplacement": "Dropbox EPIDATA"
+  "genere_le": "2026-12-20T16:17:33.052Z",
+  "partenaires": "matrice des capacités, tour d'octobre 2026",
+  "emplacement": "dépôt privé, epi4w/"
  },
  "epi": {
   "annee": 2026,
@@ -20,5 +20,5 @@
   "zs_non_rapportees": 12,
   "publie_le": "2026-12-18T15:00:38.678Z"
  },
- "mis_a_jour_le": "2026-12-18T15:00:39.045Z"
+ "mis_a_jour_le": "2026-12-20T16:17:33.910Z"
 }
